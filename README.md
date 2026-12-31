@@ -9,3 +9,20 @@ download it here: [download tanki online 2013 android](https://drive.google.com/
 plain link: https://drive.google.com/file/d/1DgnRrWs4PIVX8ux1T9O0sq6Z0dL6M51i/view?usp=drivesdk
 
 enjoy.
+
+
+tested on OnePlus 15T. it works on any phone.
+
+screenshots:
+
+![screenshot 1](435_5_s0zb.jpg)
+
+![screenshot 2](436_0_hs0k.jpg)
+
+![screenshot 3](437_2_78bv.jpg)
+
+![screenshot 4](439_1_5gst.jpg)
+
+![screenshot 5](440_3_vmnp.jpg)
+
+![screenshot 6](441_4_6nvf.jpg)
