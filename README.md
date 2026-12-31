@@ -1,2 +1,16 @@
-# tanki-online-2013-android
-Tanki Online 2013 Android v42 - joystick, supplies, bots, 9M crystals. Download link in README.
+# Tanki Online 2013 Android
+
+Tanki Online 2013 Android v42
+
+## Download
+
+[Download Tanki Online 2013 Android v42](https://drive.google.com/file/d/11cCdQCADZyXQTlbdhX8xqlDtseMfSvJa/view?usp=drivesdk)
+
+Direct link: https://drive.google.com/file/d/11cCdQCADZyXQTlbdhX8xqlDtseMfSvJa/view?usp=drivesdk
+
+## Features
+
+- Joystick controls
+- Supplies
+- Bots
+- 9M crystals
